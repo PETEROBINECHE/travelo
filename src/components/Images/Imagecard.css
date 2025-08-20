@@ -1,0 +1,56 @@
+.image_container{
+    padding:2rem;
+    width: fit-content;
+
+}
+.Places{
+    width: 400px;
+    height:300px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: white;
+    display: flex;
+
+    align-items: flex-end;
+    padding:2rem;
+    border-radius: 10px;
+    gap:10px;  
+    transition: transform 0.3s ease-in-out;  
+}
+.Country{
+    font-size: 22px;
+    font-weight: 500;
+    padding: 0.4rem 0;
+
+}
+.visit{
+    width: 100px;
+    padding:0.4rem 0;
+    background-color: #35B6D1;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 0.8rem;
+}
+.Places:hover .Country{
+    color: #ff4a52;
+}
+.Places:hover .visit{
+    background-color: #ff4a52;
+}
+.Country, .visit{
+    transition: 0.3s ease-in-out;
+}
+.Places:hover{
+    transform: translateY(-20px);
+}
+
+
+
+
+
+@media (max-width:768px){
+   .Places{
+    width: 350px;
+   } 
+}

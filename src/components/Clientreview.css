@@ -1,0 +1,70 @@
+.clientreview {
+  width: 100%;
+  height: 400px;
+  background-color: rgba(196, 191, 191, 0.281);
+}
+.clientreview_wrapper {
+  width: 60%;
+  height: 300px;
+  margin: auto;
+  text-align: center;
+  margin-top: 60px;
+  padding: 40px;
+}
+
+.quote {
+  color: white;
+  width: 40px;
+  height: 40px;
+  padding: 10px;
+  border-radius: 100%;
+  border: none;
+  background-color: aquamarine;
+  margin-left: -30px;
+}
+
+.clientreview_wrapper > h2 {
+  font-family: sans-serif;
+  margin-top: 30px;
+
+  font-size: 18px;
+  color: black;
+}
+
+.clientreview_wrapper > h3 {
+  font-family: sans-serif;
+  margin-top: 30px;
+  font-size: 18px;
+  color: grey;
+}
+
+.clientreview_wrapper > h4 {
+  font-family: sans-serif;
+  font-size: 60px;
+  margin-top: -10px;
+  color: grey;
+}
+
+.clientreview_wrapper > h4 > span {
+  font-family: sans-serif;
+
+  font-size: 60px;
+  margin-top: -40px;
+  color: rgb(226, 37, 37);
+}
+
+@media (max-width: 768px) {
+  .clientreview {
+    margin-top: 100px;
+  }
+  .clientreview_wrapper {
+    margin-top: 120px;
+    width: 100%;
+  }
+
+  .clientreview {
+    width: 100%;
+    height: 500px;
+    background-color: rgba(196, 191, 191, 0.281);
+  }
+}

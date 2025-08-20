@@ -1,0 +1,100 @@
+.Horesection_rapper{
+    width: 100%;
+    height: 100%;
+    background-color: black;
+}
+
+.Horesection_rap{
+    width: 100%;
+    height: 100%;
+    background-image: url("https://preview.colorlib.com/theme/travelo/img/banner/banner2.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    position: relative;
+    z-index: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.Horesection_text1{
+    width: 90%;
+    height: 60%;
+    /* background-color: blueviolet; */
+
+}
+
+.Horesection_text2{
+    width: 100%;
+    height: 100%;
+    /* background-color: rgb(101, 100, 103); */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.Horesection{
+    font-size: 100px;
+    font-family: "Nothing You Could Do", cursive;
+    text-transform: capitalize;
+    font-weight: 400;
+    line-height: .5;
+    color: #fff;
+    margin-bottom: 0;
+    margin-top: 40px;
+}
+
+.Horesection_subtext{
+    font-size: 20px;
+    font-weight: 400;
+    color: #FFF;
+    margin-top: 23px;
+    margin-bottom: 19px;
+}
+
+.btnExplorenow{
+    padding: 1.5rem 2rem;
+    width: 200px;
+    border-radius: 5px;
+    border: none;
+    font-size: 18px;
+    font-weight: 500;
+    color: #fff;
+    background: #1ec8b8;
+    transition: 0.3s ease-in-out;
+}
+
+.btnExplorenow:hover{
+    background-color: #FF4A52;
+}
+
+
+
+
+@media (max-width: 768px){
+    .Horesection{
+        font-size: 60px;
+        margin-top: 17vh;
+    }
+
+    .Horesection_rap{
+        height: 100%;
+    }
+    .Horesection_rapper{
+        height: 55%;
+    }
+    .Horesection_subtext{
+        font-size: 22px;
+        text-align: center;
+        /* width: 90%; */
+    }
+    .btnExplorenow{
+        height: fit-content;
+        font-size: 18px;
+        width: fit-content;
+
+    }
+    
+}

@@ -1,0 +1,46 @@
+.Video{
+    min-height: 80vh;
+    background-image:url(../../../video.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    margin: 4rem 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap:2rem;
+}
+.Video div{
+    padding:3rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #1ec6b6;
+    border-radius: 50%;
+}
+.play_btn{
+    object-fit: contain;
+    width: 20px;
+    color: white;
+    
+}
+.Video h1{
+    font-family: "Nothing You Could Do", cursive;
+    font-size: 80px;
+    font-weight: 400;
+    color: white;
+}
+
+
+@media (max-width:768px){
+    .Video h1{
+        font-size: 40px;
+    }
+    .Video div{
+        padding: 1rem;
+    }
+    .Video{
+        min-height: 60vh;
+    }
+}

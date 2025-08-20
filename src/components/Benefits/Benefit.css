@@ -1,0 +1,51 @@
+#Benefits{
+    min-height: 50vh;
+    display: flex;
+    margin: 3px 0;
+    padding: 2rem;
+    justify-content: space-around;
+}
+.image_1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    gap: 1.5rem;
+    align-items: center;
+    max-width: 300px;
+}
+.image_1 img{
+    object-fit: contain;
+    width: 100px;
+}
+.image_1 h2{
+    font-size: 22px;
+    font-weight: 500;
+}
+.image_1 p{
+    font-size: 22px;
+    line-height: 1.7;
+    color: #6E6E6E;
+    font-weight: 500;
+
+} 
+
+@media (max-width:768px){
+    #Benefits{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 2rem;
+    }
+    .image_1{
+        width: 95%;
+
+    }
+    .image_1 img{
+        width: 70px;
+    }
+    .image_1 p{
+        font-size: 18px;
+    }
+}

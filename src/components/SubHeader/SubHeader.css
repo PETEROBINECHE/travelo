@@ -1,0 +1,175 @@
+.subHeader_rapper{
+    width: 100%;
+    height: 23%;
+    background-color: #040E27;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.subheader_rap{
+    width: 90%;
+    height: 60%;
+    /* background-color: sienna;  */
+    display: flex;
+}
+
+.subheader_text{
+    width: 28%;
+    height: 100%;
+    /* background-color: slateblue; */
+    color: white;
+    font-size: 18px; 
+    font-weight: 400;
+    line-height: 1.2em;
+    font-family: "Rubik", sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.subheader_form{
+    width: 72%;
+    height: 100%;
+    /* background-color: rgb(157, 130, 238);  */
+    display: flex;
+}
+
+.subheader_where_to_go{
+    width: 28%;
+    height: 100%;
+    /* background-color: aqua; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+
+}
+
+.where_to_go_input{
+    width: 95%;
+    height: 50%;
+    background-color: transparent;
+    font-family: "Roboto", "Helvetica", "Arial", sans-serif;
+    font-size: 16px;
+    padding-left: 15px;
+    border-radius: 5px;
+    border: 1px solid #363E52;
+    cursor: pointer;
+    font-weight: 400;
+    letter-spacing: .04em;
+    line-height: 1;
+    color: #AAB1B7;
+}
+
+.subheader_select{
+    width: 28%;
+    height: 100%;
+    font-family: "Roboto", "Helvetica", "Arial", sans-serif;
+    /* background-color: rgb(234, 107, 23); */
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: .04em;
+    line-height: 1;
+    color: rgba(0, 0, 0, .87);
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.datepicker1{
+    width: 95%;
+    height: 50px;
+    background: transparent;
+    border: 1px solid #363E52;
+    line-height: 50px;
+    padding-left: 15px;
+    padding-right: 15px;
+    border-radius: 5px;
+    color: #AAB1B7;
+    cursor: pointer;
+}
+
+.subbutton_Search{
+    width: 17%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btnTraveltype{
+    width: 95%;
+    height: 60%;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: 500;
+    font-family: "Rubik", sans-serif;
+    display: inline-block;
+    padding: 13px 39px;
+    line-height: 1em;
+    text-align: center;
+    background-color: #FF4A52; 
+    border-radius: 5px;
+    border: 0;
+}
+
+.btnTraveltype:hover{
+    background-color: #1EC6B6;
+}
+
+
+
+@media (max-width: 768px){
+    .subHeader_rapper{
+        width: 100%;
+        height: 50%;
+    }
+    .subheader_rap{
+        width: 90%;
+        height: 90%;
+        display: flex;
+        flex-direction: column;
+    }
+    .subheader_text{
+        width: 65%;
+        height: 15%;
+        margin-top: 20px;
+        font-size: 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+    }
+    .subheader_form{
+        width: 100%;
+        height: 77%;
+        display: flex;
+        flex-direction: column;
+
+    }
+    .subheader_where_to_go{
+        width: 100%;
+        height: 100%;
+    }
+    .where_to_go_input{
+    width: 95%;
+    height: 75%;
+    }
+    .subheader_select{
+    width: 100%;
+    height: 100%;
+    }
+    .subbutton_Search{
+        width: 40%;
+        height: 100%;
+    }
+    .btnTraveltype{
+        width: 95%;
+        height: 70%;
+        font-size: 18px;
+        
+    }
+}
